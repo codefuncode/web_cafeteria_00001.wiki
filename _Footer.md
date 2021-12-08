@@ -1,1 +1,1 @@
-_Sidebar
+Documentación  relacionada con el diseño del software
