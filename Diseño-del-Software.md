@@ -1,1 +1,1 @@
-Documentacion_de_diseno_de_Software
+Documentación  relacionada con el diseño del software
